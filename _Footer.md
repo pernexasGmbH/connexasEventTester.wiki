@@ -1,0 +1,1 @@
+![connexas - Certified for linking SAP to Alfresco](http://connexas.eu/images/connexas_certified.png)
