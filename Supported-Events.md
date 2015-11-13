@@ -13,3 +13,23 @@ The following events are available in the latest version of the EventTester:
 * ConnexasALDocumentDeletedEventListener
 * ConnexasALDocumentStoredEventListener
 * ConnexasALDocumentUpdatedEventListener
+
+### Repository & certificate events
+* ConnexasCertificateActivatedEventListener
+* ConnexasCertificateDeactivatedEventListener
+* ConnexasCertificateStoredEventListener
+* ConnexasRepositoryCreatedEventListener
+* ConnexasRepositoryDeletedEventListener
+* ConnexasRepositoryUpdatedEventListener
+
+### SAP related events
+* ConnexasBarcodeSentEventListener
+* ConnexasCreateALDocumentSentEventListener
+* ConnexasPlusFinishedEventListener
+* ConnexasSapReplicateFinishedEventListener
+* ConnexasWorkflowSentEventListener
+
+### System events
+* ConnexasAttributeServiceChangedEventListener
+* ConnexasBootstrappingFinishedEventListener
+* ConnexasLicenseInvalidEventListener
